@@ -1,0 +1,12 @@
+{
+	"inputs": [
+		{ "type": "promptString", "id": "api-key", "description": "API key", "password": true }
+	],
+	"servers": {
+		"weather": {
+			"type": "stdio",
+			"command": "npx -y @example/weather-mcp@1.0.0",
+			"env": { "WEATHER_VERSION": "@example/weather-mcp@1.0.0" }
+		}
+	}
+}
