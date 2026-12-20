@@ -1,0 +1,6 @@
+{
+	"name": "io.github.example/crlf",
+	"version" :  "0.1.0",
+	"description": "uses \"escapes\" and \u00e9",
+	"packages": []
+}

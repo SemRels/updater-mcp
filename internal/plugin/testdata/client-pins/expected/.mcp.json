@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "npx",
+      "args": ["-y", "@example/weather-mcp@1.2.3"]
+    },
+    "weather-docker": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "example/weather-mcp:1.2.3"]
+    },
+    "weather-latest": {
+      "command": "npx",
+      "args": ["-y", "@example/weather-mcp@latest"]
+    },
+    "other": {
+      "command": "npx",
+      "args": ["-y", "@example/weather-mcp-extra@1.0.0", "@other/server@1.0.0"]
+    }
+  }
+}
