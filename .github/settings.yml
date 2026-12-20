@@ -5,7 +5,7 @@
 # yaml-language-server: $schema=http://json-schema.org/draft-07/schema#
 repository:
   name: updater-mcp
-  description: semrel updater for MCP server manifests (server.json)
+  description: Semrel updater plugin that updates the version in MCP server manifests (server.json) and pinned MCP client configs
   topics: semrel, semrel-plugin, mcp, updater
 
   private: false
