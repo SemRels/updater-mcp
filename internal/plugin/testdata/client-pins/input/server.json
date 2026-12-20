@@ -1,0 +1,9 @@
+{
+  "name": "io.github.example/weather",
+  "description": "Weather MCP server",
+  "version": "1.0.0",
+  "packages": [
+    {"registryType": "npm", "identifier": "@example/weather-mcp", "version": "1.0.0", "transport": {"type": "stdio"}},
+    {"registryType": "oci", "identifier": "docker.io/example/weather-mcp:1.0.0", "transport": {"type": "stdio"}}
+  ]
+}
