@@ -11,6 +11,7 @@ import (
 	"os"
 	"strings"
 
+	"github.com/SemRels/semrel-api/sdk"
 	plugin "github.com/SemRels/updater-mcp/internal/plugin"
 )
 
@@ -19,13 +20,17 @@ const (
 	pluginSchemaVersion = 1
 )
 
+// version is set at build time via -ldflags "-X main.version=...".
+var version = "dev"
+
 func main() {
-	root, err := os.Getwd()
-	if err != nil {
-		_, _ = fmt.Fprintf(os.Stderr, "plugin_schema_version=%d\n%s: %v\n", pluginSchemaVersion, pluginName, err)
-		os.Exit(1)
-	}
-	os.Exit(run(os.Stdout, os.Stderr, os.Getenv, root))
+	sdk.Serve(sdk.Plugin{
+		Name:           pluginName,
+		Version:        version,
+		SchemaVersion:  pluginSchemaVersion,
+		SupportsDryRun: true,
+		Updater:        newUpdaterServer(os.Stderr),
+	})
 }
 
 func run(stdout, stderr io.Writer, getenv func(string) string, root string) int {
