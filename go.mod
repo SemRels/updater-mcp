@@ -3,7 +3,7 @@ module github.com/SemRels/updater-mcp
 go 1.27.2
 
 require (
-	github.com/bmatcuk/doublestar/v4 v4.10.7
+	github.com/bmatcuk/doublestar/v4 v4.10.9
 	github.com/stretchr/testify v1.12.1
 )
 
